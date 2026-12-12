@@ -1,0 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+:root{font-family:Inter,system-ui,sans-serif;color:#202434;background:#fff;font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;--bg:#f7f8fb;--panel:#fff;--text:#202434;--muted:#777d8f;--border:#e8e9ef;--soft:#f4f5f8;--violet:#6758df}
+*{box-sizing:border-box}body{margin:0;min-width:320px}button,input,textarea,select{font:inherit}button{cursor:pointer}a{text-decoration:none;color:inherit}
+:root[data-theme="dark"]{--bg:#171924;--panel:#202230;--text:#edf0f7;--muted:#a3a7b5;--border:#343746;--soft:#292b38;--violet:#8175ef;color:#edf0f7;background:#171924}
