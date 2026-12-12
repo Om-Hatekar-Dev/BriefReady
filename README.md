@@ -31,5 +31,5 @@ If you are developing a production application, we recommend enabling type-aware
 
 See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
 
-# ClarityFlow
+# BriefReady
  e98a3f57703b93917bf2470e4e4ca81415fb653a
